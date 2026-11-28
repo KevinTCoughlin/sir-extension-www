@@ -1,7 +1,7 @@
 {
   "name": "sir-extension-www",
   "version": "1.0.0",
-  "description": "www. homepage for S.I.R browser extension",
+  "description": "Homepage for ShoutKit, a free MIT-licensed browser extension",
   "main": "index.js",
   "directories": {
     "doc": "doc"

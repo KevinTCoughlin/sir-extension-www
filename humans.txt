@@ -3,13 +3,15 @@
 
 # TEAM
 
-    <name> -- <role> -- <twitter>
+    Kevin Coughlin -- author -- @kevintcoughlin
 
 # THANKS
 
-    <name>
+    Radio Browser
 
 # TECHNOLOGY COLOPHON
 
     CSS3, HTML5
-    Apache Server Configs, jQuery, Modernizr, Normalize.css
+    Bootstrap cover layout
+    ShoutKit browser extension (Manifest V3, MIT, version 2.0.0)
+    No analytics and no tracking
