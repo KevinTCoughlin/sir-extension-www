@@ -1,5 +1,5 @@
 {
-  "name": "sir-extension-www",
+  "name": "shoutkit-browser-extension-www",
   "version": "1.0.0",
   "description": "Homepage for ShoutKit, a free MIT-licensed browser extension",
   "main": "index.js",
@@ -11,14 +11,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KevinTCoughlin/sir-extension-www.git"
+    "url": "git+https://github.com/KevinTCoughlin/shoutkit-browser-extension-www.git"
   },
   "author": "Kevin Coughlin",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/KevinTCoughlin/sir-extension-www/issues"
+    "url": "https://github.com/KevinTCoughlin/shoutkit-browser-extension-www/issues"
   },
-  "homepage": "https://github.com/KevinTCoughlin/sir-extension-www#readme",
+  "homepage": "https://github.com/KevinTCoughlin/shoutkit-browser-extension-www#readme",
   "devDependencies": {
     "http-server": "14.1.1"
   }
