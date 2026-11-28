@@ -1,4 +1,4 @@
-# sir-extension-www
+# shoutkit-browser-extension-www
 
 Website for [ShoutKit](https://github.com/cascadiacollections/shoutkit-browser-extension), a free MIT-licensed Manifest V3 browser extension (version 2.0.0).
 
